@@ -22,16 +22,18 @@ I focus on building reliable, secure infrastructure, automating operational proc
 
 ## My Infrastructure Projects
 
-Through my independent enterprise-style infrastructure lab, I build, troubleshoot, automate, and document practical infrastructure solutions.
+Through my independent enterprise-style infrastructure lab, I build, troubleshoot, secure, automate and document practical infrastructure solutions.
 
-- Zabbix Infrastructure Monitoring
-- NGINX Reverse Proxy and SSL/TLS
-- Jenkins & GitLab CI/CD Infrastructure
-- Java Application CI/CD Pipeline
-- Automated Website Deployment
-- Infrastructure Backup & Disaster Recovery
+| Project | Technical Focus |
+|---|---|
+| [Zabbix Infrastructure Monitoring](https://github.com/Richard-Majek/zabbix-infrastructure-monitoring) | Infrastructure monitoring, alerting and backup automation |
+| [NGINX Reverse Proxy & TLS](https://github.com/Richard-Majek/nginx-reverse-proxy) | Reverse proxy, DNS, HTTPS and network security |
+| [Jenkins & GitLab Infrastructure](https://github.com/Richard-Majek/jenkins-gitlab-infrastructure) | CI/CD infrastructure, Podman and RHEL |
+| [Java Application CI/CD Pipeline](https://github.com/Richard-Majek/java-application-cicd) | Automated testing, deployment, health checks and rollback |
+| [Automated Website Deployment](https://github.com/Richard-Majek/automated-website-deployment) | Website CI/CD, Apache, NGINX and release management |
+| [Infrastructure Backup & Disaster Recovery](https://github.com/Richard-Majek/infrastructure-backup-disaster-recovery) | Encrypted backups, automation and isolated recovery testing |
 
-Individual project repositories and technical documentation will be published progressively.
+**Live Infrastructure Portfolio:** [RichardMajek.com](https://richardmajek.com)
 
 ## Certifications
 
