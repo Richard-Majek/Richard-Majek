@@ -1,5 +1,5 @@
 
-![Richard Majek - Infrastructure Engineer](./Richard_Majek_LinkedIn_Banner.png)
+![Richard Majek - Infrastructure Engineer](./Richard%20Majek%20DevOps%20Cloud%20Banner.png)
 
 ## About Me
 
